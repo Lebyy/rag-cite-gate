@@ -12,7 +12,7 @@ A tiny, local-first CLI that catches **invented, misnumbered, or missing `[n]` c
 [![License](https://img.shields.io/badge/license-MIT-22C55E?style=for-the-badge)](LICENSE)
 [![Status](https://img.shields.io/badge/status-MVP-FBBF24?style=for-the-badge)](#-scope-and-limits)
 
-[**Run the demo**](#-run-it) · [**How it works**](#-how-it-works) · [**Validation gate**](https://github.com/Lebyy/rag-cite-gate/issues) · [**Found a bug?**](https://github.com/Lebyy/rag-cite-gate/issues)
+[**Run the demo**](#-run-it) · [**How it works**](#-how-it-works) · [**Validation gate**](https://github.com/Lebyy/rag-cite-gate/issues/1) · [**Found a bug?**](https://github.com/Lebyy/rag-cite-gate/issues)
 
 </div>
 
@@ -116,7 +116,7 @@ Passing fixtures only prove those fixtures conform. Valid citation IDs do **not*
 
 The gate passed an evidence review based on three public issue reports and one low-adoption direct tool. No adoption, stars, benchmark, or production-impact claims yet.
 
-- [Open validation issue](https://github.com/Lebyy/rag-cite-gate/issues)
+- [Open validation issue #1](https://github.com/Lebyy/rag-cite-gate/issues/1)
 - If you have a malformed or misnumbered RAG answer, share a **sanitized synthetic fixture** — no secrets, tokens, or private data.
 
 ## 📄 License
