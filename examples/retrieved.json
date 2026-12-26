@@ -1,0 +1,14 @@
+[
+  {
+    "id": "refunds-2026",
+    "text": "Refunds are available within 30 days of purchase."
+  },
+  {
+    "reference_id": "shipping-2026",
+    "text": "Orders ship within two business days."
+  },
+  {
+    "id": "warranty-2026",
+    "text": "The warranty covers manufacturing defects for one year."
+  }
+]

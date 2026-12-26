@@ -1,0 +1,17 @@
+{
+  "name": "rag-cite-gate",
+  "version": "0.1.0",
+  "description": "Deterministic citation-boundary checks for RAG answers",
+  "type": "module",
+  "bin": {
+    "rag-cite-gate": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js --retrieved examples/retrieved.json --answer examples/answer.md"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
